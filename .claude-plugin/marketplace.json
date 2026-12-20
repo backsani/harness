@@ -1,0 +1,12 @@
+{
+  "name": "my-ai-harness",
+  "description": "직접 만든 Claude Code 에이전트 팀 모음",
+  "owner": { "name": "my-ai-harness" },
+  "plugins": [
+    {
+      "name": "unity-debug",
+      "source": "./team/UnityDebuggingTeam",
+      "description": "재현이 불안정하거나 원인을 모르는 Unity 버그를 추적하는 디버깅 팀"
+    }
+  ]
+}

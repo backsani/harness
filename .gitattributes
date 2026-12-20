@@ -1,2 +1,15 @@
-# Auto detect text files and perform LF normalization
+# 텍스트 파일은 저장소에 LF로 저장하고, 내려받을 때는 각 PC의 Git 설정을 따른다.
 * text=auto
+
+# 셸과 Python 스크립트는 항상 LF. CRLF면 WSL, macOS, Linux에서 실행되지 않을 수 있다.
+*.sh   text eol=lf
+*.py   text eol=lf
+
+# Windows 배치 파일은 항상 CRLF.
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+
+# 이미지는 줄바꿈을 변환하지 않는다.
+*.png  binary
+*.jpg  binary
+*.jpeg binary

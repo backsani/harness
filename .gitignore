@@ -1,0 +1,33 @@
+# 로컬 전용 문서 (루트의 파일만 제외)
+/Project_Structure.md
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 환경 변수
+.env
+.env.*
+!.env.example
+
+# 로그, 임시 파일
+*.log
+*.tmp
+*.bak
+
+# 에디터
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

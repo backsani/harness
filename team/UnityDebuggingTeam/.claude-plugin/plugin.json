@@ -1,0 +1,5 @@
+{
+  "name": "unity-debug",
+  "version": "0.1.0",
+  "description": "재현이 불안정하거나 원인을 모르는 Unity 버그를 재현, 가설 반증, 수정 검증 단계로 추적하는 디버깅 팀"
+}
